@@ -1,13 +1,13 @@
 {
     "isFinished": false,
-    "epochNumber": "55",
+    "epochNumber": "56",
     "winnerCommitment": "0x0000000000000000000000000000000000000000000000000000000000000000",
     "lastCanSettleTimestamp": 1774227132529,
     "currentSealedEpoch": {
-        "epochNumber": "55",
+        "epochNumber": "56",
         "inputIndexLowerBound": "3",
         "inputIndexUpperBound": "3",
-        "tournament": "0x27597e6185791839075804c8a57759235c7dedD8",
-        "createdAt": 1796210355053
+        "tournament": "0xAdf321F6b556d23f96CC3599275DB4F57892b6A7",
+        "createdAt": 1796821245842
     }
 }
