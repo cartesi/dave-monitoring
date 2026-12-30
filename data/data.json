@@ -1,5 +1,5 @@
 {
-    "lastProcessedBlock": "26744948",
+    "lastProcessedBlock": "26744976",
     "tournaments": {
         "0xa2835312696afa86c969e40831857dbb1412627f": {
             "claims": {
@@ -715,7 +715,19 @@
                 }
             },
             "address": "0x2b2a25cda87aedcd2d2f64d948aaa2037ed00a82"
+        },
+        "0xcd8c5e5f95aab8d6f3ade322fb63890dd3fc438a": {
+            "claims": {
+                "0xbc6e0df9c1e1453eadc97f368354021a6833484651f72cad30e8e595f3655220": {
+                    "tx": "0x7e55f728d055683a07215470b47ab5837533953cc3de66109ed5dcbb18f907ff",
+                    "blockNumber": "26744952",
+                    "timestamp": "1798656191",
+                    "finalStateHash": "0xbac7adb15ec9e3c15c54142e61d98dc2224a418742bede684929ac21435f1b2b",
+                    "claimer": "0xB3aB9C1cCcb17115d1c9955cE3f7B1F4614486C6"
+                }
+            },
+            "address": "0xcd8c5e5f95aab8d6f3ade322fb63890dd3fc438a"
         }
     },
-    "lastTimestamp": "1798043159"
+    "lastTimestamp": "1798656191"
 }
